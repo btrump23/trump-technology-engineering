@@ -408,6 +408,8 @@ nav .container { gap: 1.25rem; }
 }
 .reviews-empty p { color: var(--muted); margin: 0; }
 .reviews .reviews-cta { text-align: center; margin-top: 1.5rem; }
+.reviews .testimonial-more + .reviews-cta { margin-top: 1.1rem; }
+.reviews .reviews-list .testimonial-card { margin: 0 auto; }
 .reviews.reviews-compact { padding-top: 2.5rem; }
 @media (max-width: 760px) {
   .reviews-empty { padding: 1.3rem 1.2rem; }

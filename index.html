@@ -157,16 +157,19 @@
           <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="4.5" cy="5" r="1.8"/><circle cx="19.5" cy="5" r="1.8"/><circle cx="4.5" cy="19" r="1.8"/><circle cx="19.5" cy="19" r="1.8"/><path d="M6 6.5l4 3.5M18 6.5l-4 3.5M6 17.5l4-3.5M18 17.5l-4-3.5"/></svg></div>
           <h3>Systems Engineering</h3>
           <p>Requirements, architecture and integration for complex systems, so every part works together from day one.</p>
+          <a href="contact.html?service=systems-engineering" class="card-link">Start a conversation &rarr;</a>
         </article>
         <article class="card">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div>
           <h3>Training &amp; Workshops</h3>
           <p>Hands-on AI and technology training that gets your team confident and productive quickly.</p>
+          <a href="contact.html?service=training" class="card-link">Start a conversation &rarr;</a>
         </article>
         <article class="card">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21L21 3M7 21l-4-4M14 4l6 6M10 8l2 2M7 11l2 2"/></svg></div>
           <h3>Engineering Consulting</h3>
           <p>Independent technical advice and process improvement, from early concept reviews to delivery.</p>
+          <a href="contact.html?service=engineering-consulting" class="card-link">Start a conversation &rarr;</a>
         </article>
         <article class="card" id="prototyping">
           <span class="badge">Now taking orders</span>
@@ -182,18 +185,42 @@
     </div>
   </section>
 
-  <section id="testimonial" class="testimonial" aria-label="Client testimonial">
+  <section id="reviews" class="reviews testimonial" aria-labelledby="reviews-title">
     <div class="container">
-      <figure class="testimonial-card">
-        <blockquote>
-          <p>“When a friend started her own AI business, I told her to come over and show me some stuff. Mind blown. This morning I did what would normally take me a day in half an hour. And doing real stuff: linking my CRM to AI to follow up quotes, update quotes and email follow-ups. For the first time in a long time I’m actually excited about being at my computer. I cannot recommend Bron highly enough.”</p>
-        </blockquote>
-        <figcaption>
-          <span class="testimonial-name">Tamlyn Carr</span>
-          <span class="testimonial-org">Director, Wentworth Care</span>
-        </figcaption>
-      </figure>
+      <h2 class="section-title" id="reviews-title">Client <span>reviews</span></h2>
+      <p class="section-sub">Kind words from people we’ve worked with. If we’ve helped you, a short review on Google is always appreciated.</p>
+
+      <div class="reviews-list">
+        <figure class="testimonial-card review-card" id="testimonial">
+          <blockquote>
+            <p>“When a friend started her own AI business, I told her to come over and show me some stuff. Mind blown. This morning I did what would normally take me a day in half an hour. And doing real stuff: linking my CRM to AI to follow up quotes, update quotes and email follow-ups. For the first time in a long time I’m actually excited about being at my computer. I cannot recommend Bron highly enough.”</p>
+          </blockquote>
+          <figcaption>
+            <span class="testimonial-name">Tamlyn Carr</span>
+            <span class="testimonial-org">Director, Wentworth Care</span>
+          </figcaption>
+        </figure>
+
+        <!--
+          Tamlyn Carr's Google review — paste the verbatim text from Google
+          when Bronwyn provides it. Do not invent the wording.
+
+          <figure class="testimonial-card review-card" id="tam-google-review">
+            <blockquote>
+              <p>“PASTE GOOGLE REVIEW TEXT HERE.”</p>
+            </blockquote>
+            <figcaption>
+              <span class="testimonial-name">Tamlyn Carr</span>
+              <span class="testimonial-org">Google review</span>
+            </figcaption>
+          </figure>
+        -->
+      </div>
+
       <p class="testimonial-more"><a href="recommendations.html">See recommendations</a></p>
+      <div class="cta-row reviews-cta">
+        <a class="btn" href="GOOGLE_REVIEW_URL" target="_blank" rel="noopener noreferrer">Leave us a Google review</a>
+      </div>
     </div>
   </section>
 
@@ -298,40 +325,6 @@
       <div class="cta-row">
         <a href="contact.html" class="btn">Start a project</a>
         <a href="about.html" class="btn btn-outline">About TT</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="reviews" class="reviews" aria-labelledby="reviews-title">
-    <div class="container">
-      <h2 class="section-title" id="reviews-title">Google <span>reviews</span></h2>
-      <p class="section-sub">If we’ve worked together, a short review on Google helps others decide if we’re the right fit.</p>
-
-      <div class="reviews-list">
-        <!--
-          Add real Google reviews here, quoted verbatim. Use this markup:
-
-          <figure class="testimonial-card review-card">
-            <blockquote>
-              <p>“Exact quote from Google.”</p>
-            </blockquote>
-            <figcaption>
-              <span class="testimonial-name">Reviewer name as shown on Google</span>
-              <span class="testimonial-org">Google review</span>
-            </figcaption>
-          </figure>
-
-          Do not invent names, quotes, or star ratings.
-          Once a .review-card is added, the empty state below hides automatically.
-        -->
-      </div>
-
-      <div class="reviews-empty">
-        <p>No Google reviews to show yet. Be the first to leave one.</p>
-      </div>
-
-      <div class="cta-row reviews-cta">
-        <a class="btn" href="GOOGLE_REVIEW_URL" target="_blank" rel="noopener noreferrer">Leave us a Google review</a>
       </div>
     </div>
   </section>
