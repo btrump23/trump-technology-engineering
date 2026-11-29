@@ -367,11 +367,14 @@
           <h2>Book a free 15-minute call</h2>
           <p class="form-note">Or tell me which workflow is slowing you down — I’ll reply with next steps.</p>
 
-          <form name="ai-quick-start" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/ai-quick-start/thanks.html">
-            <input type="hidden" name="form-name" value="ai-quick-start" />
-            <p class="hp">
-              <label>Don’t fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
-            </p>
+          <form name="ai-quick-start" method="POST" action="https://api.web3forms.com/submit">
+            <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY" />
+            <input type="hidden" name="subject" value="New AI Quick Start enquiry – trump.tech" />
+            <input type="hidden" name="from_name" value="trump.tech" />
+            <input type="hidden" name="redirect" value="https://trump.tech/ai-quick-start/thanks.html" />
+            <div class="hp" aria-hidden="true">
+              <label>Don’t fill this out <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" /></label>
+            </div>
             <div>
               <label for="name">Name</label>
               <input id="name" name="name" type="text" autocomplete="name" required />

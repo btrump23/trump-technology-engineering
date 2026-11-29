@@ -104,7 +104,9 @@
     .contact-wrap { max-width: 680px; margin: 0 auto; }
     form { display: grid; gap: 1.1rem; }
     .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
-    label { display: block; font-size: .9rem; font-weight: 600; margin-bottom: .35rem; }
+    .row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.1rem; }
+    label, .group-label { display: block; font-size: .9rem; font-weight: 600; margin-bottom: .35rem; }
+    .group-label { color: var(--text); }
     input, select, textarea {
       width: 100%; padding: .85rem 1rem; border-radius: 10px;
       background: var(--surface); border: 1px solid var(--border); color: var(--text);
@@ -118,7 +120,8 @@
     .form-status { font-weight: 600; min-height: 1.4em; }
     .form-status.ok { color: var(--pink-light); }
     .form-status.err { color: #ff6b6b; }
-    .hp { position: absolute; left: -9999px; }
+    .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    label + .form-note { margin: -.15rem 0 .45rem; }
 
     /* Footer */
     footer { border-top: 1px solid var(--border); padding: 2.5rem 0; color: var(--muted); font-size: .9rem; }
@@ -128,7 +131,7 @@
     .socials a:hover { color: var(--pink); border-color: var(--pink); }
 
     @media (max-width: 760px) {
-      .about-grid, .row { grid-template-columns: 1fr; }
+      .about-grid, .row, .row-3 { grid-template-columns: 1fr; }
       .btn-outline { margin: .75rem 0 0; }
     }
   
@@ -137,6 +140,8 @@
     .page-top { padding-top: 5rem; }
     .card-link { display: inline-block; margin-top: .9rem; font-weight: 700; }
     .card-link:hover { color: var(--pink-light); }
+    .card-actions { display: flex; flex-wrap: wrap; gap: .15rem 1.15rem; margin-top: .35rem; }
+    .card-actions .card-link { margin-top: .55rem; }
     .cta-row { margin-top: 2rem; }
     .thanks { min-height: 60vh; display: grid; place-items: center; text-align: center; }
     .thanks p { color: var(--muted); max-width: 32rem; margin: 1rem auto 2rem; }

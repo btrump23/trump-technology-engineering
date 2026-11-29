@@ -56,10 +56,15 @@
       <h2 class="section-title">Let's <span>talk</span></h2>
       <p class="section-sub">Tell me what you're working on — AI Quick Start, custom AI and systems work, a <a href="index.html#websites">website package</a>, or something else — and I'll get back to you within one business day.</p>
 
-      <!-- Netlify Forms: detected automatically at deploy. Submissions appear in the Netlify dashboard under Forms. -->
-      <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
-        <input type="hidden" name="form-name" value="contact" />
-        <p class="hp"><label>Don’t fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+      <!-- Web3Forms: submissions are emailed to the address on the Web3Forms access key. -->
+      <form id="contact-form" name="contact" method="POST" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY" />
+        <input type="hidden" name="subject" value="New contact message – trump.tech" />
+        <input type="hidden" name="from_name" value="trump.tech" />
+        <input type="hidden" name="redirect" value="https://trump.tech/thanks.html" />
+        <div class="hp" aria-hidden="true">
+          <label>Don’t fill this out <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" /></label>
+        </div>
         <div class="row">
           <div>
             <label for="name">Name</label>
