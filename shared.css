@@ -388,3 +388,27 @@ button { font-family: inherit; }
   .buy .btn { display: block; text-align: center; }
 }
 nav .container { gap: 1.25rem; }
+
+/* Google reviews — empty until real quotes are added. Never invent reviews or ratings. */
+.reviews-list {
+  display: none;
+  gap: 1.25rem;
+  max-width: 46rem;
+  margin: 0 auto;
+}
+.reviews-list:has(.review-card) { display: grid; }
+.reviews-list:has(.review-card) ~ .reviews-empty { display: none; }
+.reviews-empty {
+  max-width: 46rem;
+  margin: 0 auto;
+  border: 1px dashed rgba(255,255,255,.16);
+  border-radius: var(--radius);
+  padding: 1.6rem 1.75rem;
+  background: rgba(255,255,255,.025);
+}
+.reviews-empty p { color: var(--muted); margin: 0; }
+.reviews .reviews-cta { text-align: center; margin-top: 1.5rem; }
+.reviews.reviews-compact { padding-top: 2.5rem; }
+@media (max-width: 760px) {
+  .reviews-empty { padding: 1.3rem 1.2rem; }
+}
