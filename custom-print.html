@@ -62,9 +62,7 @@
         <input type="hidden" name="subject" value="New custom print request – trump.tech" />
         <input type="hidden" name="from_name" value="trump.tech" />
         <input type="hidden" name="redirect" value="https://trump.tech/thanks.html" />
-        <div class="hp" aria-hidden="true">
-          <label>Don’t fill this out <input type="checkbox" name="botcheck" tabindex="-1" /></label>
-        </div>
+        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
         <div class="row">
           <div>
             <label for="name">Name</label>
@@ -159,6 +157,8 @@
           <label for="notes">Notes</label>
           <textarea id="notes" name="notes" placeholder="Anything else that would help — fit, finish, quantity splits, or questions."></textarea>
         </div>
+        <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
+        <p class="form-status" role="alert" aria-live="polite"></p>
         <div>
           <button type="submit" class="btn">Send print request</button>
         </div>
@@ -228,6 +228,8 @@
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 
+  <script src="https://web3forms.com/client/script.js" async defer></script>
+  <script src="form-spam-guard.js" defer></script>
   <script src="favicon-sparkle.js" defer></script>
 </body>
 </html>

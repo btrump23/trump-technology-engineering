@@ -414,3 +414,7 @@ nav .container { gap: 1.25rem; }
 @media (max-width: 760px) {
   .reviews-empty { padding: 1.3rem 1.2rem; }
 }
+
+    /* Form spam protection */
+    .hidden { display: none !important; }
+    .h-captcha { margin: .15rem 0 .25rem; }

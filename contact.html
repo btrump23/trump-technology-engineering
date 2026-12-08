@@ -62,9 +62,7 @@
         <input type="hidden" name="subject" value="New contact message – trump.tech" />
         <input type="hidden" name="from_name" value="trump.tech" />
         <input type="hidden" name="redirect" value="https://trump.tech/thanks.html" />
-        <div class="hp" aria-hidden="true">
-          <label>Don’t fill this out <input type="checkbox" name="botcheck" tabindex="-1" /></label>
-        </div>
+        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
         <div class="row">
           <div>
             <label for="name">Name</label>
@@ -105,6 +103,8 @@
           <label for="message">Message</label>
           <textarea id="message" name="message" required></textarea>
         </div>
+        <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
+        <p class="form-status" role="alert" aria-live="polite"></p>
         <div>
           <button type="submit" class="btn">Send message</button>
         </div>
@@ -133,6 +133,8 @@
 (function(){var v=new URLSearchParams(location.search).get('service');var s=document.getElementById('service');if(v&&s){for(var o of s.options){if(o.value===v){s.value=v;break;}}}})();
 </script>
 
+  <script src="https://web3forms.com/client/script.js" async defer></script>
+  <script src="form-spam-guard.js" defer></script>
   <script src="favicon-sparkle.js" defer></script>
 </body>
 </html>
