@@ -218,9 +218,9 @@
     .nav-links a { color: var(--muted); font-weight: 500; text-decoration: none; }
     .nav-links a:hover { color: var(--text); }
     .nav-links a[aria-current="page"], .nav-links a.nav-offer { color: var(--pink); }
-    .nav-toggle { position: absolute; opacity: 0; pointer-events: none; }
+    .nav-toggle { position: absolute; top: 0; left: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
     .nav-burger { display: none; cursor: pointer; color: var(--text); font-size: 1.4rem; line-height: 1; padding: .3rem .55rem; border: 1px solid var(--border); border-radius: 10px; }
-    @media (max-width: 760px) {
+    @media (max-width: 1070px) {
       nav.site .container { flex-wrap: wrap; }
       .nav-burger { display: block; }
       .nav-links { display: none; width: 100%; flex-direction: column; gap: .25rem; padding-top: .75rem; }
@@ -251,6 +251,7 @@
         <li><a href="../recommendations.html">Recommendations</a></li>
         <li><a href="../contact.html">Contact</a></li>
         <li><a href="../about.html">About</a></li>
+        <li><a href="../faq.html">FAQ</a></li>
         <li class="nav-cta"><a href="../contact.html">Start a project</a></li>
       </ul>
     </div>
@@ -416,7 +417,8 @@
         <a href="../about.html">About</a>
         <a href="../recommendations.html">Recommendations</a>
         <a href="#how">How it works</a>
-        <a href="#faq">FAQ</a>
+        <a href="../faq.html">FAQ</a>
+        <a href="#faq">Questions people ask</a>
         <a href="#book">Book</a>
         <a href="../contact.html">Contact</a>
         <a href="https://www.linkedin.com/in/bronwyn-trump-5159a620" target="_blank" rel="noopener noreferrer">LinkedIn</a>
