@@ -20,13 +20,14 @@
   <meta property="og:image" content="https://trump.tech/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Trump Technology &amp; Engineering — pink TT logo on black" />
+  <meta property="og:image:alt" content="Trump Technology &amp; Engineering — TTE pink-ring logo on black. Melbourne · working with clients remotely" />
   <meta property="og:locale" content="en_AU" />
   <meta property="og:site_name" content="Trump Technology &amp; Engineering" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="One session. One automation. Real time back." />
   <meta name="twitter:description" content="AI Quick Start for small businesses, delivered remotely. $999 AUD." />
   <meta name="twitter:image" content="https://trump.tech/og-image.png" />
+  <meta name="twitter:image:alt" content="Trump Technology &amp; Engineering — TTE pink-ring logo on black. Melbourne · working with clients remotely" />
 
   <style>
     :root {
@@ -212,26 +213,32 @@
     }
     /* Shared site nav (matches main site) */
     nav.site { position: sticky; top: 0; z-index: 20; background: rgba(0,0,0,0.85); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
-    nav.site .container { width: min(1100px, 90%); display: flex; align-items: center; justify-content: space-between; padding: 1rem 0; }
+    nav.site .container { width: min(1100px, 90%); display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; padding: .85rem 0; }
     nav.site .logo { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.02em; text-decoration: none; }
-    .nav-links { display: flex; gap: 1.5rem; list-style: none; }
-    .nav-links a { color: var(--muted); font-weight: 500; text-decoration: none; }
+    .nav-links { display: flex; gap: 1.15rem; list-style: none; }
+    .nav-links a { color: var(--muted); font-weight: 500; text-decoration: none; font-size: .92rem; white-space: nowrap; }
     .nav-links a:hover { color: var(--text); }
     .nav-links a[aria-current="page"], .nav-links a.nav-offer { color: var(--pink); }
     .nav-toggle { position: absolute; top: 0; left: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
     .nav-burger { display: none; cursor: pointer; color: var(--text); font-size: 1.4rem; line-height: 1; padding: .3rem .55rem; border: 1px solid var(--border); border-radius: 10px; }
-    @media (max-width: 1070px) {
+    @media (max-width: 1240px) {
       nav.site .container { flex-wrap: wrap; }
-      .nav-burger { display: block; }
-      .nav-links { display: none; width: 100%; flex-direction: column; gap: .25rem; padding-top: .75rem; }
+      .brand { order: 1; flex: 1 1 auto; min-width: 0; max-width: calc(100% - 5rem); }
+      .nav-burger { display: block; order: 2; margin-left: auto; flex: 0 0 auto; }
+      .nav-links { display: none; order: 3; flex: 1 0 100%; width: 100%; flex-direction: column; gap: .25rem; padding-top: .75rem; }
       .nav-links a { display: block; padding: .5rem 0; }
       .nav-toggle:checked ~ .nav-links { display: flex; }
     }
 
     /* Brand nav (matches main site restyle) */
     .brand { display:flex; align-items:center; gap:.8rem; color:var(--text); font-weight:800; text-decoration:none; }
-    .brand-mark { width:40px; height:40px; border-radius:50%; display:grid; place-items:center; font-weight:900; font-size:.95rem; color:#fff;
-      background: radial-gradient(circle at 30% 25%, rgba(255,110,199,.35), #160810 70%); border:1px solid rgba(255,20,147,.55); box-shadow:0 0 18px rgba(255,20,147,.35); }
+    @media (max-width: 1240px) {
+      .brand { order: 1; flex: 1 1 auto; min-width: 0; max-width: calc(100% - 5rem); }
+    }
+    .brand-mark { width:52px; height:52px; border-radius:50%; display:block; flex:0 0 auto; object-fit:cover; background:#000;
+      box-shadow:0 0 18px rgba(255,20,147,.35); }
+    .brand-name { font-size:1.02rem; white-space: nowrap; }
+    @media (max-width: 900px) { .brand-mark { width:44px; height:44px; } .brand-name { font-size:.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } }
     .nav-links { align-items:center; }
     .nav-links .nav-cta a { background: linear-gradient(135deg, #ff1493, #ff6ec7); color:#120010; font-weight:800; padding:.6rem 1.15rem; border-radius:999px; }
     @media (max-width: 900px) { .brand-name { font-size:.9rem; } .nav-links { gap:1rem; } }
@@ -240,7 +247,7 @@
 <body>
   <nav class="site">
     <div class="container">
-      <a href="../index.html" class="brand" aria-label="Trump Technology &amp; Engineering — Home"><span class="brand-mark">TT</span><span class="brand-name">Trump Technology &amp; Engineering</span></a>
+      <a href="../index.html" class="brand" aria-label="Trump Technology &amp; Engineering — Home"><img class="brand-mark" src="../tte-logo.png" alt="" width="52" height="52" decoding="async" /><span class="brand-name">Trump Technology &amp; Engineering</span></a>
       <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" />
       <label for="nav-toggle" class="nav-burger" aria-hidden="true">&#9776;</label>
       <ul class="nav-links">

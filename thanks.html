@@ -20,11 +20,11 @@
     .thanks { text-align: center; padding: 5.5rem 0 4.5rem; position: relative; overflow: hidden; }
     .thanks-stage { position: relative; display: inline-flex; flex-direction: column; align-items: center; min-height: 7.5rem; margin-bottom: .25rem; }
     .thanks-tt {
-      font-size: clamp(3.4rem, 10vw, 4.6rem); font-weight: 900; line-height: 1;
-      display: inline-block; transform-origin: 50% 70%;
+      width: clamp(7.2rem, 22vw, 9.4rem); height: auto;
+      display: block; transform-origin: 50% 70%;
       animation: tt-dance 2.4s ease-in-out infinite;
       filter: drop-shadow(0 0 18px rgba(255,20,147,.35));
-      position: relative; z-index: 2;
+      position: relative; z-index: 2; border-radius: 50%;
     }
     @keyframes tt-dance {
       0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
@@ -86,7 +86,7 @@
 
   <nav class="site">
     <div class="container">
-      <a href="index.html" class="brand" aria-label="Trump Technology &amp; Engineering — Home"><span class="brand-mark">TT</span><span class="brand-name">Trump Technology &amp; Engineering</span></a>
+      <a href="index.html" class="brand" aria-label="Trump Technology &amp; Engineering — Home"><img class="brand-mark" src="tte-logo.png" alt="" width="52" height="52" decoding="async" /><span class="brand-name">Trump Technology &amp; Engineering</span></a>
       <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" />
       <label for="nav-toggle" class="nav-burger" aria-hidden="true">&#9776;</label>
       <ul class="nav-links">
@@ -123,7 +123,7 @@
             <path fill="url(#hh)" d="M50 88C22 68 8 52 8 34c0-12 9-22 21-22 8 0 15 4 21 12 6-8 13-12 21-12 12 0 21 10 21 22 0 18-14 34-42 54z"/>
           </svg>
         </div>
-        <div class="big gradient-text thanks-tt">TT</div>
+        <img class="thanks-tt" src="tte-logo.png" alt="" width="150" height="150" decoding="async" />
       </div>
       <h2 class="section-title" style="margin-top:1rem">Thanks! Your message is <span>on its way</span>.</h2>
       <p>I’ll get back to you within one business day.</p>
@@ -137,7 +137,7 @@
   <footer>
     <div class="container footer-grid">
       <div>
-        <div><span class="gradient-text" style="font-weight:800">TT</span> Trump Technology &amp; Engineering</div>
+        <div class="footer-brand"><img class="footer-logo" src="tte-logo.png" alt="" width="32" height="32" decoding="async" /> Trump Technology &amp; Engineering</div>
         <div><span class="loc-ico"></span>Based in Melbourne · clients welcome anywhere (remote)</div>
         <div><a href="faq.html">FAQ</a></div>
       </div>
