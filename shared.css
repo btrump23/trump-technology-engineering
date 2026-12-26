@@ -161,11 +161,11 @@ nav .container { padding: .85rem 0; }
 .brand { display: flex; align-items: center; gap: .8rem; color: var(--text); font-weight: 800; letter-spacing: -.01em; }
 .brand:hover { color: var(--text); }
 .brand-mark {
-  width: 48px; height: 48px; border-radius: 50%; display: block; flex: 0 0 auto;
+  width: 52px; height: 52px; border-radius: 50%; display: block; flex: 0 0 auto;
   object-fit: cover; background: #000;
   box-shadow: 0 0 18px rgba(255,20,147,.35);
 }
-.brand-name { font-size: 1.02rem; }
+.brand-name { font-size: 1.02rem; white-space: nowrap; }
 .footer-brand { display: flex; align-items: center; gap: .55rem; }
 .footer-logo {
   width: 32px; height: 32px; border-radius: 50%; display: block; flex: 0 0 auto;
@@ -181,7 +181,8 @@ nav .container { padding: .85rem 0; }
 @media (max-width: 1100px) { .nav-links { gap: .85rem; } .brand-name { font-size: .95rem; } }
 @media (max-width: 900px) {
   .brand-name { font-size: .9rem; } .nav-links { gap: .7rem; }
-  .brand-mark { width: 42px; height: 42px; }
+  .brand-mark { width: 44px; height: 44px; }
+  .brand-name { white-space: normal; }
 }
 @media (max-width: 1070px) { .nav-links .nav-cta a { text-align: center; margin-top: .5rem; } }
 
