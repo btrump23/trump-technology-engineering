@@ -1,4 +1,4 @@
-/*! TTE favicon sparkle — subtle pink glitter on the circular TTE pink-ring tab icon.
+/*! TTE favicon sparkle — subtle pink glitter on the TRUMP pink T tab icon.
    Respects prefers-reduced-motion. Pauses when the tab is hidden. */
 (function () {
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -27,7 +27,7 @@
 
   var logo = new Image();
   logo.decoding = 'async';
-  logo.src = base + 'tte-logo.png';
+  logo.src = base + 'favicon-trump.png?v=trump2027';
 
   var sparks = [
     { x: 18, y: 14 }, { x: 46, y: 16 }, { x: 28, y: 40 }, { x: 40, y: 12 },
