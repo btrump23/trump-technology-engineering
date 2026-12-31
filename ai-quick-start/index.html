@@ -235,6 +235,20 @@
     .nav-links { align-items:center; }
     .nav-links .nav-cta a { background: linear-gradient(135deg, #ff1493, #ff6ec7); color:#120010; font-weight:800; padding:.6rem 1.15rem; border-radius:999px; }
     @media (max-width: 900px) { .brand-name { font-size:.9rem; } .nav-links { gap:1rem; } }
+/* Make room for the Work with me navigation link */
+@media (min-width: 1071px) and (max-width: 1280px) {
+  nav.site .container { flex-wrap: wrap; }
+  .nav-burger { display: block; }
+  .nav-links { display: none; width: 100%; flex-direction: column; gap: .25rem; padding-top: .75rem; align-items: stretch; }
+  .nav-links a { display: block; padding: .5rem 0; }
+  .nav-toggle:checked ~ .nav-links { display: flex; }
+  .nav-links .nav-cta a { text-align: center; margin-top: .5rem; }
+}
+@media (min-width: 1281px) {
+  nav.site .container { width: min(1320px, 94%); gap: 1rem; }
+  .nav-links { gap: .9rem; }
+  nav .brand { flex-shrink: 0; }
+}
   </style>
 </head>
 <body>
@@ -253,6 +267,7 @@
         <li><a href="../about.html">About</a></li>
         <li><a href="../faq.html">FAQ</a></li>
         <li class="nav-cta"><a href="../contact.html">Start a project</a></li>
+        <li><a href="/start/">Work with me</a></li>
       </ul>
     </div>
   </nav>
@@ -420,6 +435,7 @@
         <a href="../faq.html">FAQ</a>
         <a href="#faq">Questions people ask</a>
         <a href="#book">Book</a>
+        <a href="/start/">Work with me</a>
         <a href="../contact.html">Contact</a>
         <a href="https://www.linkedin.com/in/bronwyn-trump-5159a620" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
